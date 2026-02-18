@@ -3,28 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Green Screen Blog</title>
-    <style>
-        body {
-            background-color: #000000;
-            color: #00ffff;
-            font-family: 'Courier New', Courier, monospace;
-            text-align: center;
-            text-shadow: 0 0 10px #00ffff;
-            background: repeating-linear-gradient(
-                rgba(255, 255, 255, 0.1),
-                rgba(255, 255, 255, 0.1) 1px,
-                rgba(0, 0, 0, 0.1) 1px,
-                rgba(0, 0, 0, 0.1) 2px
-            );
-        }
-        h1, h2, h3, p {
-            text-shadow: 0 0 10px #00ffff;
-        }
-    </style>
+    <title>Vintage Blog</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Welcome to the Green Screen Blog</h1>
-    <p>This blog is inspired by the aesthetics of vintage computers.</p>
+    <div class="container">
+        <header>
+            <h1>] VINTAGE BLOG</h1>
+            <p class="tagline">Apple II Inspired Personal Writing</p>
+        </header>
+        
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="SEARCH POSTS..." aria-label="Search posts">
+        </div>
+        
+        <main id="postsContainer">
+            <article class="post">
+                <h2 class="post-title">] Welcome to My Vintage Blog</h2>
+                <p class="post-date">2026-02-18</p>
+                <p class="post-content">This blog captures the essence of vintage computing with an Apple II inspired design. The dark background paired with off-white text creates that authentic retro feel from the early days of personal computing.</p>
+            </article>
+            
+            <article class="post">
+                <h2 class="post-title">] The Beauty of Simplicity</h2>
+                <p class="post-date">2026-02-15</p>
+                <p class="post-content">In an age of complex frameworks and endless dependencies, there's something refreshing about a simple HTML, CSS, and JavaScript blog. No build process, no compilation - just pure, straightforward web development.</p>
+            </article>
+            
+            <article class="post">
+                <h2 class="post-title">] Retro Computing Memories</h2>
+                <p class="post-date">2026-02-10</p>
+                <p class="post-content">The Apple II was revolutionary. Its simple design, the distinctive monochrome display, and the satisfying click of its keyboard defined an era. This blog is a tribute to that aesthetic.</p>
+            </article>
+        </main>
+        
+        <footer>
+            <p>] END OF POSTS</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
 </body>
 </html>

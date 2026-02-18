@@ -1,21 +1,40 @@
-// search.js
+// Vintage Blog Search Functionality
 
-// Sample data of blog posts
-const blogPosts = [
-    { id: 1, title: 'First Post', content: 'This is the first blog post.' },
-    { id: 2, title: 'Second Post', content: 'This is the second blog post.' },
-    { id: 3, title: 'Third Post', content: 'This is the third blog post.' },
-];
+document.addEventListener('DOMContentLoaded', function() {
+    const searchInput = document.getElementById('searchInput');
+    const postsContainer = document.getElementById('postsContainer');
+    const posts = Array.from(postsContainer.querySelectorAll('.post'));
+    
+    // Search functionality
+    if (searchInput) {
+        searchInput.addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            posts.forEach(post => {
+                const title = post.querySelector('.post-title').textContent.toLowerCase();
+                const content = post.querySelector('.post-content').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || content.includes(searchTerm)) {
+                    post.style.display = 'block';
+                } else {
+                    post.style.display = 'none';
+                }
+            });
+        });
+    }
+});
 
-// Function to search blog posts
-function searchPosts(query) {
-    return blogPosts.filter(post =>
-        post.title.toLowerCase().includes(query.toLowerCase()) ||
-        post.content.toLowerCase().includes(query.toLowerCase())
-    );
+// Sample function to add new posts dynamically (optional)
+function addPost(title, date, content) {
+    const postsContainer = document.getElementById('postsContainer');
+    const article = document.createElement('article');
+    article.className = 'post';
+    
+    article.innerHTML = `
+        <h2 class="post-title">] ${title}</h2>
+        <p class="post-date">${date}</p>
+        <p class="post-content">${content}</p>
+    `;
+    
+    postsContainer.appendChild(article);
 }
-
-// Example usage:
-const searchTerm = 'first'; // Replace with desired search term
-const results = searchPosts(searchTerm);
-console.log(results);
