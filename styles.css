@@ -1,43 +1,19 @@
-/* Styles for Apple II Green Monochrome Styling */
-
-body {
-    background-color: #00FF00; /* Apple II Green */
-    color: #000000; /* Black text */
-    font-family: 'Apple II', sans-serif;
-    line-height: 1.5;
-    font-size: 16px;
-    text-align: center;
+.retro-monitor {
+  background-color: #4c3b2a; /* Dark beige background */
+  color: #ffb732; /* Amber text color */
+  font-family: 'Apple II', monospace;
+  text-shadow: 0 0 5px rgba(255, 183, 50, 0.3);
+  /* Scanline effects */
+  background-image: repeating-linear-gradient(
+    rgba(0,0,0,0.1) 0,
+    rgba(0,0,0,0.1) 10%,
+    rgba(0,0,0,0) 10%,
+    rgba(0,0,0,0) 20%
+  );
 }
-
-h1, h2, h3, h4, h5, h6 {
-    text-shadow: 1px 1px 0 #000; /* Scanline effect */
+.orange-text {
+  color: #ffb732; /* Amber text */
 }
-
-/* Scanline Effect */
-@keyframes scanlines {
-    0% {background-position: 0 0;}
-    100% {background-position: 0 10px;}
-}
-
-/* Adding a scanline overlay */
-body::before {
-    content: '';
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: repeating-linear-gradient(
-        rgba(255, 255, 255, 0.1),
-        rgba(255, 255, 255, 0.1) 1px,
-        transparent 1px,
-        transparent 2px
-    );
-    pointer-events: none;
-    animation: scanlines 0.2s linear infinite;
-}
-
-/* Typographic styles */
-p {
-    font-family: 'Courier New', monospace;
+.orange-background {
+  background-color: #ffb732; /* Amber background */
 }
