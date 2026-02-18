@@ -1,19 +1,139 @@
-.retro-monitor {
-  background-color: #4c3b2a; /* Dark beige background */
-  color: #ffb732; /* Amber text color */
-  font-family: 'Apple II', monospace;
-  text-shadow: 0 0 5px rgba(255, 183, 50, 0.3);
-  /* Scanline effects */
+/* Vintage Apple II Inspired Blog Styles */
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a; /* Dark background */
+  color: #e8e8e8; /* Off-white text */
+  font-family: 'Courier New', Courier, monospace;
+  line-height: 1.6;
+  padding: 20px;
+  
+  /* CRT Scanline Effect */
   background-image: repeating-linear-gradient(
-    rgba(0,0,0,0.1) 0,
-    rgba(0,0,0,0.1) 10%,
-    rgba(0,0,0,0) 10%,
-    rgba(0,0,0,0) 20%
+    0deg,
+    rgba(0, 0, 0, 0.15) 0px,
+    rgba(0, 0, 0, 0.15) 1px,
+    transparent 1px,
+    transparent 2px
   );
+  
+  /* Subtle glow effect */
+  text-shadow: 0 0 1px rgba(232, 232, 232, 0.5);
 }
-.orange-text {
-  color: #ffb732; /* Amber text */
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
 }
-.orange-background {
-  background-color: #ffb732; /* Amber background */
+
+/* Header Styles */
+header {
+  margin-bottom: 40px;
+  border-bottom: 2px solid #e8e8e8;
+  padding-bottom: 20px;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  color: #e8e8e8;
+}
+
+.tagline {
+  font-size: 0.9em;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+/* Search Container */
+.search-container {
+  margin-bottom: 30px;
+}
+
+#searchInput {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  background-color: #2a2a2a;
+  color: #e8e8e8;
+  border: 2px solid #e8e8e8;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1em;
+}
+
+#searchInput::placeholder {
+  color: #888;
+}
+
+#searchInput:focus {
+  outline: none;
+  background-color: #333;
+  box-shadow: 0 0 10px rgba(232, 232, 232, 0.3);
+}
+
+/* Post Styles */
+.post {
+  margin-bottom: 40px;
+  padding: 20px;
+  border: 1px solid #444;
+  background-color: rgba(42, 42, 42, 0.3);
+}
+
+.post-title {
+  font-size: 1.5em;
+  margin-bottom: 5px;
+  color: #e8e8e8;
+}
+
+.post-date {
+  font-size: 0.85em;
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
+
+.post-content {
+  font-size: 1em;
+  line-height: 1.8;
+}
+
+/* Footer */
+footer {
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 2px solid #e8e8e8;
+  text-align: center;
+  opacity: 0.7;
+}
+
+/* Blinking Cursor Effect (optional retro touch) */
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  
+  .container {
+    padding: 10px;
+  }
+  
+  h1 {
+    font-size: 1.5em;
+  }
+  
+  .post-title {
+    font-size: 1.2em;
+  }
 }

@@ -1,11 +1,11 @@
-# Green Screen Blog
+# Vintage Blog
 
-A retro Apple II green monochrome themed blog for personal writing.
+A retro Apple II inspired blog with a vintage computing aesthetic.
 
 ## Features
 
-- **Apple II Green Monochrome Aesthetic**: Authentic green-on-black color scheme (#00FF00 on #000000)
-- **CRT Scanline Effects**: Visual authenticity with animated scanlines
+- **Apple II Inspired Design**: Dark background with off-white text (#e8e8e8 on #1a1a1a) for an authentic vintage feel
+- **CRT Scanline Effects**: Visual authenticity with subtle scanline effects
 - **Client-Side Search**: Instant search through post titles and content
 - **Simple & Lightweight**: Pure HTML, CSS, and JavaScript - no dependencies
 - **Responsive Design**: Works on modern browsers while maintaining retro look
@@ -32,8 +32,9 @@ A retro Apple II green monochrome themed blog for personal writing.
 Edit `index.html` and add new articles in the main section:
 
 ```html
-<article>
-    <h2 class="post-title">Your Post Title</h2>
+<article class="post">
+    <h2 class="post-title">] Your Post Title</h2>
+    <p class="post-date">2026-02-18</p>
     <p class="post-content">Your post content here...</p>
 </article>
 ```
@@ -50,8 +51,8 @@ Simply type in the search bar to filter posts in real-time (client-side, no serv
 
 ### Change Colors
 Edit `styles.css` and modify:
-- `background-color: #00FF00;` - Change the green color
-- `color: #000000;` - Change the text color
+- `background-color: #1a1a1a;` - Change the dark background color
+- `color: #e8e8e8;` - Change the off-white text color
 
 ### Adjust Scanline Effect
 Modify the `@keyframes scanlines` animation in `styles.css` for different intensities.
